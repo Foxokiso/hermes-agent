@@ -67,6 +67,7 @@ hermes skills uninstall <skill-name>
 | [**brag**](../user-guide/skills/optional/creative/creative-brag.md) | Project launch video via Hyperframes, upstream-maintained. |
 | [**brag-slim**](../user-guide/skills/optional/creative/creative-brag-slim.md) | Launch video from a project or URL, upstream-maintained. |
 | [**comfyui**](../user-guide/skills/optional/creative/creative-comfyui.md) | Generate images, video, and audio via diffusion workflows. |
+| [**comfyui-colab-drive**](../user-guide/skills/optional/creative/creative-comfyui-colab-drive.md) | Run ComfyUI jobs on a Colab GPU through Google Drive. |
 | [**concept-diagrams**](../user-guide/skills/optional/creative/creative-concept-diagrams.md) | Generate flat, minimal educational SVG visuals as HTML. |
 | [**creative-ideation**](../user-guide/skills/optional/creative/creative-creative-ideation.md) | Generate ideas via named methods from creative practice. |
 | [**design-md**](../user-guide/skills/optional/creative/creative-design-md.md) | Author/validate/export Google's DESIGN.md token spec files. |
