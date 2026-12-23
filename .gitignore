@@ -339,3 +339,6 @@ infografico/
 /pm/.lock.json.lock
 
 apps/desktop/.dist-build*
+
+# HarnessKit writes a session log after every agent reply
+.harnesskit/session-logs/
